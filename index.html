@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haryana Brews | 3D Cafe</title>
+<style>
+:root{--p:#d35400;--s:#f1c40f;--d:#111;--g:rgba(255,255,255,0.1)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:var(--d);color:#fff;overflow-x:hidden}
+nav{display:flex;justify-content:space-between;padding:1rem 5%;background:rgba(0,0,0,0.8);position:fixed;width:100%;top:0;z-index:1000;border-bottom:1px solid var(--g)}
+.logo{color:var(--s);font-weight:bold;font-size:1.5rem}
+.nav a{color:#fff;text-decoration:none;margin-left:20px}
+.btn{background:var(--p);padding:8px 15px;border-radius:20px;color:#fff;text-decoration:none}
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;position:relative}
+.hero h1{font-size:3rem;margin-bottom:1rem;background:linear-gradient(to right,#fff,var(--s));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#aaa;margin-bottom:2rem}
+.coffee-3d{width:300px;height:300px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);animation:float 6s ease-in-out infinite}
+.coffee-3d img{width:100%;filter:drop-shadow(0 10px 20px rgba(0,0,0,0.5))}
+@keyframes float{0%,100%{transform:translate(-50%,-50%) translateY(0)}50%{transform:translate(-50%,-50%) translateY(-20px)}}
+.menu{padding:4rem 5%;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.card{background:var(--g);backdrop-filter:blur(10px);border:1px solid var(--g);border-radius:15px;padding:1.5rem;transition:0.3s;transform-style:preserve-3d}
+.card:hover{transform:translateY(-10px) rotateX(5deg);box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:10px}
+.card h3{color:var(--s);margin:1rem 0}
+.card .price{color:var(--p);font-weight:bold}
+footer{padding:2rem;text-align:center;background:#000;border-top:1px solid var(--g)}
+footer p{color:#777}
+@media(max-width:768px){.hero h1{font-size:2rem}.nav{flex-direction:column;gap:1rem}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">Haryana Brews</div>
+<div><a href="#menu">Menu</a><a href="https://wa.me/918168520346" class="btn">Order</a></div>
+</nav>
+<section class="hero">
+<h1>Best Brews in Haryana</h1>
+<p>Fresh, 3D, & Delicious</p>
+<div class="coffee-3d"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400"></div>
+</section>
+<section class="menu" id="menu">
+<h2 style="text-align:center;margin-bottom:2rem;color:var(--s)">Our Menu</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400"><h3>Latte</h3><p>Smooth & Creamy</p><span class="price">₹150</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=400"><h3>Cold Brew</h3><p>24h Steeped</p><span class="price">₹180</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400"><h3>Chai</h3><p>Desi Masala</p><span class="price">₹40</span></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=400"><h3>Croissant</h3><p>Buttery & Flaky</p><span class="price">₹80</span></div>
+</section>
+<footer>
+<p>© 2023 Haryana Brews</p>
+<p>Rohtak, Haryana</p>
+</footer>
+</body>
+</html>
